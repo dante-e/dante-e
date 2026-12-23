@@ -3,6 +3,6 @@
 ## Stuff you can try
 
 - **[Input Kit](https://d-e.dev/input-kit/)** hides the sensitive bits of your logs before you paste them into an AI, then puts them back in the reply. ([code](https://github.com/dante-e/input-kit))
-- **[JSON Grid](https://www.jsongrid.dev/)** turns JSON and XML into tables you can search. ([code](https://github.com/dante-e/grid))
+- **[JSON Grid](https://www.jsongrid.dev/)** turns JSON and XML into tables you can search. ([code](https://github.com/dante-e/json-grid))
 
 Both of them run in your browser, and there's nothing to install.
