@@ -1,8 +1,4 @@
-# Hi, I'm Dante
-
-I'm a DevOps engineer in Toronto. I went to school for electrical engineering and ended up liking software way more. Lately I've been getting into agents and machine learning, mostly because I think they're really cool.
-
-My website is **[d-e.dev](https://d-e.dev)**. That's where I put notes on whatever I'm working on. [Is Rose a person or a flower?](https://d-e.dev/writing/rose/) is a good one to start with.
+**[d-e.dev](https://d-e.dev)**. <--- where I put notes on whatever I'm working on. [Is Rose a person or a flower?](https://d-e.dev/writing/rose/) is a good one to start with.
 
 ## Stuff you can try
 
