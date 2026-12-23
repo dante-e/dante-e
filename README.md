@@ -1,4 +1,4 @@
-**[d-e.dev](https://d-e.dev)**. <--- where I put notes on whatever I'm working on. [Is Rose a person or a flower?](https://d-e.dev/writing/rose/) is a good one to start with.
+**[d-e.dev](https://d-e.dev)** <--- where I put notes on whatever I'm working on. [Is Rose a person or a flower?](https://d-e.dev/writing/rose/) is a good one to start with.
 
 ## Stuff you can try
 
