@@ -1,8 +1,7 @@
-**[d-e.dev](https://d-e.dev)** <--- where I put notes on whatever I'm working on. [Is Rose a person or a flower?](https://d-e.dev/writing/rose/) is a good one to start with.
+**[d-e.dev](https://d-e.dev)** <--- where i put notes on whatever i'm working on. [is rose a person or a flower](https://d-e.dev/writing/rose/) is a good one to start with.
 
-## Stuff you can try
+## stuff you can try
 
-- **[Input Kit](https://d-e.dev/input-kit/)** hides the sensitive bits of your logs before you paste them into an AI, then puts them back in the reply. ([code](https://github.com/dante-e/input-kit))
-- **[JSON Grid](https://www.jsongrid.dev/)** turns JSON and XML into tables you can search. ([code](https://github.com/dante-e/json-grid))
+- **[input kit](https://d-e.dev/input-kit/)** hides the sensitive bits of your logs before you paste them into an agent, then puts them back in the reply. [code](https://github.com/dante-e/input-kit)
+- **[json grid](https://www.jsongrid.dev/)** turns json and xml into tables you can search. [code](https://github.com/dante-e/json-grid)
 
-Both of them run in your browser, and there's nothing to install.
